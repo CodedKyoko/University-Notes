@@ -1,5 +1,6 @@
 [
   "make-md",
   "obsidian-style-settings",
-  "obsidian-latex-suite"
+  "obsidian-latex-suite",
+  "shiki-highlighter"
 ]
