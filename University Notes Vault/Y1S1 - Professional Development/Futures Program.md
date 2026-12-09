@@ -15,6 +15,26 @@ Lincoln award - Employer Projects.
 
 [Careers Fair](https://new.express.adobe.com/webpage/xHVpbCRqr8w7d#school-of-engineering-physical-sciences) - *Wednesday 14th October 2026* 10-15. (quiet time 14:30-15).
 
+# Study Abroad
+
+After the second year, you can do study abroad. (SVERIGE?????)
+
+>[!Funding]
+>*small* tuition fee of £1427 - Available from student finance
+>Maintenance loan still received from student finance
+>*May* be eligible for further funding
+
+>[!Benefits]
+>Personal growth
+>- Confidence, Resilience, Motivation and Self Awareness
+>Professional Skills
+>- Communication, organisation, problem solving, networking and teamwork
+>Practical Skills
+>- First hand expereince, independancy and Bugdeting
+
+MALMO UNI - SVERIIGIGIEEEE <3 <3 <3 <3 <3 <3
+
+
 # Get Skilled, Get Hired
 
 # 
